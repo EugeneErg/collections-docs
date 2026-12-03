@@ -9,3 +9,5 @@ npm ci
 npm run dev                                  # readmes from GitHub
 READMES_FROM=~/src npm run dev               # readmes from local clones in ~/src/<repo>
 ```
+
+The "Products" menu and the footer link to the author's other sites (`scripts/products.mjs`); the same file is in every docs repository: collections-docs, icu-i18n-docs and assert-docs.
