@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress'
 import { groups } from '../../scripts/packages.mjs'
+import { productsFooter, productsNav } from '../../scripts/products.mjs'
 
 export default defineConfig({
   title: 'Collections',
@@ -13,6 +14,7 @@ export default defineConfig({
       { text: 'Recipes', link: '/guide/recipes' },
       { text: 'Reference', link: '/packages/collections' },
       { text: 'Packages', link: '/packages/' },
+      productsNav('Collections'),
     ],
     sidebar: {
       '/guide/': [
@@ -39,6 +41,6 @@ export default defineConfig({
     editLink: {
       pattern: 'https://github.com/EugeneErg/collections-docs/edit/main/docs/:path',
     },
-    footer: { message: 'MIT licensed' },
+    footer: { message: `MIT licensed · Also: ${productsFooter('Collections')}` },
   },
 })
