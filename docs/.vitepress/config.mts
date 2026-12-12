@@ -27,6 +27,7 @@ export default defineConfig({
             { text: 'Lists, sets and maps', link: '/guide/lists-sets-maps' },
             { text: 'Static analysis', link: '/guide/static-analysis' },
             { text: 'JSON and frameworks', link: '/guide/json-and-frameworks' },
+            { text: 'Performance', link: '/guide/performance' },
             { text: 'Recipes', link: '/guide/recipes' },
           ],
         },
